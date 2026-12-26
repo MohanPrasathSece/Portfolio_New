@@ -187,10 +187,10 @@ em { font-style: normal; font-weight: 350; }
 .spec-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .spec-card { border: 2px solid var(--black); border-radius: 20px; padding: clamp(24px, 2.5vw, 34px); display: flex; flex-direction: column; gap: 16px; box-shadow: 5px 6px 0 var(--black); transition: transform .28s ease, box-shadow .28s ease; }
 .spec-card:hover { transform: translate(-3px, -3px); box-shadow: 9px 10px 0 var(--black); }
-.spec-card-0 { background: var(--blue); color: #f8f9f2; }
-.spec-card-0 p { color: #f8f9f2; }
-.spec-card-1 { background: #bca8eb; color: #121212; }
-.spec-card-2 { background: #fae767; color: #121212; }
+.spec-card-0 { background: #dce5ff; color: var(--black); }
+.spec-card-0 p { color: #2b2d27; }
+.spec-card-1 { background: #eae3fc; color: var(--black); }
+.spec-card-2 { background: #fdf5b8; color: var(--black); }
 .spec-badge { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; font-size: 14px; font-weight: 650; background: var(--paper); color: var(--black); border: 2px solid var(--black); box-shadow: 2px 3px 0 var(--black); }
 .spec-card h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.12; }
 .spec-card p { font-size: 16px; line-height: 1.55; color: #2b2d27; }

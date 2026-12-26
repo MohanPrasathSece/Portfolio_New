@@ -34,7 +34,7 @@ export const portfolio = {
   availability: "Open to digital marketing roles and growth-focused projects.",
   email: "mohanprasath563@gmail.com",
   socials: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/company/zyra-digitals/" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/mohan-prasath-b89a58286/" },
   ],
   founder: {
     name: "Mohan Prasath S",
