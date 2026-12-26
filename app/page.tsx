@@ -33,7 +33,7 @@ const personSchema = {
   "@id": `${siteUrl}/#person`,
   name: portfolio.founder.name,
   jobTitle: portfolio.title,
-  image: `${siteUrl}/icon.svg`,
+  image: `${siteUrl}/favicon.png`,
   description: site.description,
   url: siteUrl,
   email: `mailto:${portfolio.email}`,
