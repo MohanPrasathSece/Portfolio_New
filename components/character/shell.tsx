@@ -19,7 +19,7 @@ class SceneBoundary extends Component<{ children: ReactNode }, { failed: boolean
   render() { return this.state.failed ? <div className="character-loading"><Poster /></div> : this.props.children; }
 }
 const trickDialogue: Record<Trick, string> = {
-  Dance: "A little celebration never hurts.", "Punching bag": "Okay, okay. I felt that!", Panic: "Wait… did I push to production?", Fly: "See you up there!", Vanish: "Now you see me…", Hiccup: "Hic! Excuse me.", Peekaboo: "Found you!", Selfie: "Hold that thought. Say cheese!", Dizzy: "The world is spinning.", Sneeze: "Ah… ah… achoo!", Sulk: "I’ll be over here for a minute.",
+  Dance: "A little celebration never hurts.", "Punching bag": "Okay, okay. I felt that!", Panic: "Wait… did I break the live site?", Fly: "See you up there!", Vanish: "Now you see me…", Hiccup: "Hic! Excuse me.", Peekaboo: "Found you!", Selfie: "Hold that thought. Say cheese!", Dizzy: "The world is spinning.", Sneeze: "Ah… ah… achoo!", Sulk: "I’ll be over here for a minute.",
 };
 
 type Pickup = { pointerId: number; touch: boolean; start: Point; offset: Point; active: boolean; target: HTMLDivElement; hold?: ReturnType<typeof setTimeout> };

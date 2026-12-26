@@ -52,7 +52,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
     name: project.title,
     description: project.summary,
     url: `${siteUrl}/projects/${project.slug}`,
-    creator: { "@type": "Organization", name: "Zyra Digitals" },
+    creator: { "@type": "Person", name: site.name },
     keywords: project.stack.join(", "),
     about: project.role,
   };
@@ -60,10 +60,10 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(creativeWork) }} />
     <header className="case-header"><Link className="pill" href="/#work"><span aria-hidden="true">←</span> All work</Link><div className="case-external-links">{project.repositories?.map((link) => <a key={link.url} href={link.url} className="pill" target="_blank" rel="noopener noreferrer">{link.label} <span aria-hidden="true">↗</span></a>)}{project.repositoryUrl && <a href={project.repositoryUrl} className="pill" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>}{project.url && <a href={project.url} className="pill" target="_blank" rel="noopener noreferrer">Visit site <span aria-hidden="true">↗</span></a>}</div></header>
-    <div className="case-title"><p className="eyebrow">SELECTED WORK</p><h1>{project.title}</h1><dl className="case-facts">{project.year && <div><dt>Year</dt><dd>{project.year}</dd></div>}<div><dt>Role</dt><dd>{project.role}</dd></div><div><dt>Stack</dt><dd>{project.stack.join(", ")}</dd></div></dl></div>
-    <div className="case-hero"><DeviceFrame project={project} /></div>{!project.desktop && <p className="case-media-note">Illustrative preview. Project screenshots are still to come.</p>}
+    <div className="case-title"><p className="eyebrow">SELECTED WORK</p><h1>{project.title}</h1><dl className="case-facts">{project.year && <div><dt>Year</dt><dd>{project.year}</dd></div>}<div><dt>Role</dt><dd>{project.role}</dd></div><div><dt>Focus</dt><dd>{project.stack.join(", ")}</dd></div></dl></div>
+    <div className="case-hero"><DeviceFrame project={project} natural /></div>{!project.desktop && <p className="case-media-note">Illustrative preview. Project screenshots are still to come.</p>}
     <div className="case-intro" data-reveal><p>{project.summary}</p>{project.contributions.length > 0 && <ul>{project.contributions.map((contribution) => <li key={contribution}>{contribution}</li>)}</ul>}</div>
-    {project.sections.map((section, index) => <section className="case-section" key={section.title}><div className="case-text" data-reveal><span className="eyebrow">0{index + 1}</span><h2>{section.title}</h2><p>{section.body}</p></div>{section.media ? <div className="case-custom-media"><Image src={section.media.src} alt={section.media.alt} width={1600} height={1000} sizes="95vw" /></div> : <div className={`case-devices case-devices-${index}`} data-reveal><DeviceFrame project={project} variant={index} desktopOverride={section.desktopMedia} /><DeviceFrame project={project} mobile variant={index} mobileOverride={section.mobileMedia} /></div>}</section>)}
+    {project.sections.map((section, index) => <section className="case-section" key={section.title}><div className="case-text" data-reveal><span className="eyebrow">0{index + 1}</span><h2>{section.title}</h2><p>{section.body}</p></div>{section.media ? <div className="case-custom-media" data-reveal><Image src={section.media.src} alt={section.media.alt} width={1600} height={1000} sizes="(max-width: 700px) 92vw, 1100px" /></div> : <div className={`case-devices ${index % 2 === 1 ? "case-devices-1" : ""}`} data-reveal><DeviceFrame project={project} variant={index} desktopOverride={section.desktopMedia} natural /><DeviceFrame project={project} mobile variant={index} mobileOverride={section.mobileMedia} /></div>}</section>)}
     <Link href={`/projects/${next.slug}`} className="next-project"><span>Next project</span><strong>{next.title}</strong><span aria-hidden="true">↗</span></Link>
   </main>;
 }

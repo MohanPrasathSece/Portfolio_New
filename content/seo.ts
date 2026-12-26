@@ -1,6 +1,6 @@
 ﻿﻿import { portfolio } from "./portfolio";
 
-export const siteUrl = "https://www.zyradigitals.com";
+export const siteUrl = "https://mohanprasath.in";
 
 export const site = {
   name: portfolio.name,
@@ -8,22 +8,22 @@ export const site = {
   title: portfolio.title,
   url: siteUrl,
   description:
-    "Zyra Digitals is a creative digital agency in Coimbatore building modern business websites, custom web experiences, e-commerce stores, SEO-friendly websites and creative 3D web design.",
-  tagline: "Good design. Clean code. Websites that actually do their job.",
+    "Mohan Prasath S specializes in SEO, branding, and designing high-converting websites and landing pages - supported by skills in social media marketing, marketing funnels, GA4, GTM, and conversion tracking.",
+  tagline: "Clear strategy. Measurable tracking. Growth that compounds.",
   locale: "en_IN",
   email: portfolio.email,
   founder: portfolio.founder,
   services: [
-    "Website Design",
-    "Website Development",
-    "3D Website Design",
-    "Creative Website Design",
-    "Business Websites",
-    "E-commerce Website Development",
-    "Landing Page Development",
-    "Website Redesign",
-    "SEO Services",
-    "Branding and Digital Design",
+    "Search Engine Optimization (SEO)",
+    "On-Page SEO",
+    "Off-Page SEO",
+    "Technical SEO",
+    "Keyword Research",
+    "Branding & Visual Identity",
+    "Social Media Marketing",
+    "Marketing Funnels",
+    "Conversion Tracking",
+    "Google Analytics 4 & Tag Manager",
   ],
   location: {
     city: "Coimbatore",
@@ -35,39 +35,38 @@ export const site = {
 };
 
 export const brandKeywords = [
-  "Zyra Digitals",
-  "Zyra Digitals Coimbatore",
-  "Zyra Digitals official website",
-  "Zyra Digitals digital agency",
-  "Zyra Digitals website design",
-  "Zyra Digitals website development",
+  "Mohan Prasath",
   "Mohan Prasath S",
-  "Mohan Prasath S Coimbatore",
+  "Mohan Prasath Coimbatore",
+  "Mohan Prasath digital marketing",
+  "Mohan Prasath SEO",
+  "Mohan Prasath portfolio",
   "Zyra Digitals founder",
 ];
 
 export const serviceKeywords = [
-  "website design company Coimbatore",
-  "website development company in Coimbatore",
-  "best website designer in Coimbatore",
-  "best web design company in Coimbatore",
-  "3D website design company",
-  "creative website design Coimbatore",
-  "e-commerce website development",
-  "business website development Coimbatore",
-  "web design agency Coimbatore",
-  "SEO services Coimbatore",
-  "branding and digital design",
+  "digital marketing specialist Coimbatore",
+  "SEO specialist Coimbatore",
+  "on-page SEO",
+  "off-page SEO",
+  "technical SEO",
+  "keyword research",
+  "branding specialist",
+  "social media marketing",
+  "marketing funnel strategy",
+  "Google Analytics 4",
+  "Google Tag Manager",
+  "Meta Pixel conversion tracking",
 ];
 
 export const pageMeta = {
   home: {
-    title: "Website Design & Development Company in Coimbatore | Zyra Digitals",
+    title: "Mohan Prasath S | SEO, Branding & Converting Websites",
     description:
-      "Zyra Digitals is a creative digital agency in Coimbatore building modern business websites, custom web experiences, e-commerce stores, SEO-friendly websites and creative 3D web design.",
+      "Portfolio of Mohan Prasath S - specializing in SEO, branding, and designing high-converting websites and landing pages.",
   },
   work: {
     title: "Selected Work",
-    description: "A selection of websites and digital experiences built by Zyra Digitals.",
+    description: "Selected SEO, branding, and high-converting website projects by Mohan Prasath S.",
   },
 };

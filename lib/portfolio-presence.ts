@@ -22,7 +22,7 @@ export function createWordCue(count: number, play: () => void) {
   };
 }
 
-export const awayTitle = "I'll wait here - Zyra Digitals";
+export const awayTitle = "I'll wait here - Mohan Prasath";
 export function createAwayTitle(document: Pick<Document, "title" | "hidden" | "hasFocus">) {
   let original = document.title;
   function update() {

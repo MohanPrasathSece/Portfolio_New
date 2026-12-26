@@ -2,10 +2,10 @@
 import assert from "node:assert/strict";
 const base = process.env.PORTFOLIO_TEST_URL ?? "http://127.0.0.1:3000";
 for (const [route, status, expected] of [
-  ["/", 200, "Zyra Digitals"],
+  ["/", 200, "Mohan Prasath"],
   ["/projects/placement-app", 200, "Endodontic Clinic"],
-  ["/projects/real-time-chat", 200, "Revenue Operations Agency"],
-  ["/projects/portfolio", 200, "Fine Jewellery Store"],
+  ["/projects/real-time-chat", 200, "Happy Dental Agency"],
+  ["/projects/portfolio", 200, "Orchid Dental"],
   ["/resume", 200, "September 2026"],
   ["/resume/data", 200, "Data engineering"],
   ["/404", 404, "Back home"],
