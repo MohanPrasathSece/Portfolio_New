@@ -173,7 +173,7 @@ export const scenes = projects.slice(0, 3).map((project, index) => ({
   demo: (["compare", "scratch", "variants"] as const)[index],
   dialogue: [
     ["First up, a dental clinic in London.", "Search-friendly structure with clear treatments and easy booking.", "From first click to final scroll, trust drives conversion."],
-    ["Next, Happy Dental Agency.", "London SEO to rank higher, branding, website & social posters - 5× more enquiries.", "Scratch to reveal the preview, then explore the results."],
+    ["Next, Happy Dental Agency.", "Helped them rank higher in London with SEO and a fresh brand - bringing 5× more enquiries.", "Scratch to reveal the preview, then explore the results."],
     ["And here’s Orchid Dental in London.", "Logo, branding, local SEO & Search Console - 6.89k impressions in 3 months.", "Switch the views to explore the site and SEO performance."],
   ][index],
 }));
