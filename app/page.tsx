@@ -90,11 +90,11 @@ export default function Home() {
           <div className="section-label-row" data-reveal><p className="section-kicker">What I specialize in</p></div>
           <div className="spec-grid">{portfolio.services.map((service, index) => <article className={`spec-card spec-card-${index}`} key={service.title} data-reveal><span className="spec-badge">0{index + 1}</span><h3>{service.title}</h3><p>{service.description}</p></article>)}</div>
         </div>
-        <div className="skills-section">
-          <div className="section-label-row" data-reveal><p className="section-kicker">Skills</p></div>
-          <div className="skills-grid">{portfolio.skills.map((group) => <article className="skill-card" key={group.category} data-reveal><h3>{group.category}</h3><ul className="skill-chips">{group.items.map((item) => <li key={item}>{item}</li>)}</ul></article>)}</div>
+        <div className="skills-section" data-reveal>
+          <p className="eyebrow">Skills</p>
+          <div className="skills-grid">{portfolio.skills.map((group) => <div key={group.category}><h3>{group.category}</h3><p>{group.items.join(", ")}</p></div>)}</div>
         </div>
-        <div className="approach-strip" data-reveal><p><strong>My approach</strong><span>{portfolio.approach}</span></p><ShootingStar className="approach-star" /></div>
+        <div className="education-note" data-reveal><p>My approach<br /><span>{portfolio.approach}</span></p></div>
       </section>
     </section>
     <footer id="contact" tabIndex={-1} className="contact grid-surface" data-character="contact" data-tour="outro"><div className="contact-top"><h2>Let’s grow<br /><em>your brand.</em></h2><p>{portfolio.availability}</p><CopyEmail email={portfolio.email} /></div><div className="footer-links">{portfolio.socials.map((link) => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}<a href="https://www.zyradigitals.com/" target="_blank" rel="noopener noreferrer">Zyra Digitals ↗</a><Link href="/#work">Explore my work ↗</Link><a href="https://wa.me/919025421149">+91 90254 21149 ↗</a><a href={`mailto:${portfolio.email}`}>Get in touch ↗</a></div><div className="footer-meta"><span>© {new Date().getFullYear()} {portfolio.name}</span><TrickButton /></div><div className="footer-small"><p>Built by Mohan Prasath. Strategy, creativity, and measurable growth.</p><a className="back-to-top" href="#main">Back to top <ShootingStar /></a></div></footer>
