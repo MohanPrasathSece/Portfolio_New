@@ -356,7 +356,37 @@ em { font-style: normal; font-weight: 350; }
   .case-devices .device-phone .art-nav { padding-top: 2px; }
   .case-devices .device-phone .art-copy { font-size: 12px; }
   .case-custom-media { padding: 4%; border-radius: 12px; }
-  .skills-grid { grid-template-columns: 1fr; gap: 24px; }
+  .background-section { margin-top: 64px; padding-bottom: 32px; }
+  .background-heading { flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
+  .background-heading h2 { font-size: 36px; }
+  .about-profile-card { padding: 16px; gap: 18px; border-radius: 16px; box-shadow: 3px 4px 0 var(--black); }
+  .about-photo-frame { max-width: 240px; margin: 0 auto; border-radius: 12px; box-shadow: 2px 3px 0 var(--black); }
+  .about-location-badge { left: 10px; bottom: 10px; font-size: 11px; padding: 4px 10px; }
+  .about-profile-body { gap: 12px; }
+  .about-role-pill { font-size: 11px; padding: 6px 12px; }
+  .about-profile-body h3 { font-size: 28px; }
+  .about-bio-text { font-size: 15px; line-height: 1.5; }
+  .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; margin-top: 4px; }
+  .about-stat-pill { padding: 10px 12px; border-radius: 12px; box-shadow: 2px 3px 0 var(--black); }
+  .about-stat-pill strong { font-size: 20px; }
+  .about-stat-pill span { font-size: 11px; line-height: 1.3; }
+  .section-label-row { margin-bottom: 14px; }
+  .section-kicker { font-size: 11px; padding: 6px 12px; }
+  .spec-section, .skills-section { margin-top: 40px; }
+  .spec-grid { gap: 14px; }
+  .spec-card { padding: 18px; gap: 10px; border-radius: 14px; box-shadow: 3px 4px 0 var(--black); }
+  .spec-badge { width: 32px; height: 32px; font-size: 12px; }
+  .spec-card h3 { font-size: 20px; }
+  .spec-card p { font-size: 14px; line-height: 1.5; }
+  .skills-grid { grid-template-columns: 1fr; gap: 14px; }
+  .skill-card { padding: 18px; border-radius: 14px; box-shadow: 3px 4px 0 var(--black); }
+  .skill-card h3 { font-size: 17px; margin-bottom: 10px; }
+  .skill-chips { gap: 6px; }
+  .skill-chips li { font-size: 12px; padding: 6px 10px; }
+  .approach-strip { margin-top: 36px; padding: 18px; border-radius: 14px; gap: 16px; box-shadow: 3px 4px 0 #fb7c2b; }
+  .approach-strip p { font-size: 16px; }
+  .approach-strip strong { font-size: 10px; }
+  .approach-star { width: 28px; height: 28px; }
   .experience-entry:first-child ul { grid-template-columns: 1fr; }
   .next-project { padding: 60px 0 95px; }
   .next-project > span:last-child { font-size: 45px; }
