@@ -70,7 +70,7 @@ test("migrated content has real destinations and preserves the animation scene I
   assert.ok(portfolio.email.includes("@"));
   assert.deepEqual(scenes.map((scene) => scene.id), ["project-one", "project-two", "project-three"]);
   assert.deepEqual(projects.map((project) => project.slug), ["placement-app", "real-time-chat", "portfolio"]);
-  assert.ok(portfolio.socials.some((link) => new URL(link.url).hostname.endsWith("instagram.com")));
+  assert.ok(portfolio.socials.some((link) => new URL(link.url).hostname.endsWith("linkedin.com")));
   for (const project of projects) {
     assert.notEqual(project.status, "placeholder");
     assert.ok(project.contributions.length > 0);
